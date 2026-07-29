@@ -1,0 +1,7 @@
+# GPU: recent torch ships CUDA wheels on PyPI; if you need a specific CUDA, add e.g.
+#   --extra-index-url https://download.pytorch.org/whl/cu124
+torch
+numpy<2
+pillow>=10
+spandrel>=0.4          # universal SR model loader (ESRGAN, DAT, HAT, SwinIR, …)
+spandrel_extra_arches>=0.2
